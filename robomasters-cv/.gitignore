@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+robomasters-env/
+
+# YOLO cache
+*.cache
+train.cache
+val.cache
+
+# YOLO weights (except best)
+last.pt
+
+# YOLO training artifacts to skip
+runs/detect/runs/robomasters/weights/last.pt
+runs/detect/runs/robomasters/train_batch*.jpg
+runs/detect/runs/robomasters/val_batch*_labels.jpg
+runs/detect/runs/robomasters/args.yaml
+runs/detect/runs/robomasters/confusion_matrix.png
+runs/detect/runs/robomasters/boxR_curve.png
+runs/detect/runs/robomasters/boxP_curve.png
+
+yolov8n.pt
+

@@ -1,0 +1,7 @@
+names:
+  0: robot
+  1: armor_plate
+path: .
+train: images/train
+val: images/val
+
